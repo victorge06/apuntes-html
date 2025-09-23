@@ -1,4 +1,7 @@
 # Apuntes de HTML del curso 2025-26
+
+[imagen de fondo](sta-je-html.jpg)
+
 HTML, o HyperText Markup Language, es el lenguaje estándar que se utiliza para estructurar y presentar el contenido de una página web. Se usa en conjunto con otros lenguajes como CSS y JavaScript para crear sitios web funcionales y atractivos. HTML define los elementos de una página, como texto, imágenes y enlaces, mediante el uso de etiquetas que indican al navegador cómo organizar la información. 
 
 ## ¿Cómo funciona?
