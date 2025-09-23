@@ -1,5 +1,7 @@
 # Apuntes de HTML del curso 2025-26
 
+[Página de wikipedia acerca de HTML](https://es.wikipedia.org/wiki/HTML)
+
 ![html](https://desarrolloweb.com/media/761/imagenes-html.jpg)
 
 ![imagen de fondo](imges/sta-je-html.jpg)
