@@ -11,15 +11,3 @@ HTML, o HyperText Markup Language, es el lenguaje estándar que se utiliza para 
 1. **Estándar web:** Es el lenguaje fundamental para crear y diseñar páginas web, asegurando que los sitios sean visualmente atractivos y funcionales en diferentes dispositivos.<p>  </p>
 2. **Base para el desarrollo web:** Junto con CSS (para el estilo) y JavaScript (para la interactividad), HTML es esencial para la creación de cualquier sitio web moderno.
 
-**Ejemplo de página HTML**
-` ` `html
-<html>
-<head>
-</head>
-  
-<body>
-  HOLA MUNDO.
-</body>
-
-</html>
-` ` `
